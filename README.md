@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FREDTECHSYSTEMS/fredtechsystems/main/assets/fredtech-logo.webp" width="252" alt="Logo oficial FREDTECH" />
+<img src="https://raw.githubusercontent.com/FREDTECHSYSTEMS/fredtechsystems/main/assets/fredtech-logo-animado.svg" width="252" alt="Logo oficial FREDTECH" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0B0B0C,100:252525&text=FREDTECHSYSTEMS&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Desenvolvimento%20de%20Software%20%7C%20Produtos%20Digitais%20%7C%20Tecnologia&descAlignY=68&descSize=14" width="100%" alt="FREDTECHSYSTEMS — Desenvolvimento de Software" />
 
