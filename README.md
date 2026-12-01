@@ -135,14 +135,6 @@ Uma seleção de produtos e aplicações que idealizei ou desenvolvi. Alguns pro
 
 </div>
 
-## Atividade de contribuições
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/FREDTECHSYSTEMS/fredtechsystems/output/github-contribution-grid-snake.svg" alt="Animação das contribuições no GitHub" />
-
-</div>
-
 ---
 
 <div align="center">
