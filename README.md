@@ -1,3 +1,4 @@
+<img width="2172" height="724" alt="Logo futurista FREDTECH em ciano" src="https://github.com/user-attachments/assets/c59bf60c-8bcf-4105-8ecc-00f28e3529fa" />
 <!-- ======================================================= -->
 <!-- FREDTECHSYSTEMS | README do perfil GitHub                -->
 <!-- ======================================================= -->
