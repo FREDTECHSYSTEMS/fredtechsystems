@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="./assets/fredtech-solutions-logo.svg" width="520" alt="FREDTECH SOLUTIONS" />
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:080C14,50:101B2B,100:173653&text=FREDERICO%20GOULART%20ABREU&fontColor=FFFFFF&fontSize=38&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20DIGITAL%20PRODUCT%20CREATOR&descAlignY=65&descSize=13" alt="Frederico Goulart Abreu" />
 
 # Frederico Goulart Abreu
@@ -74,8 +76,8 @@ A selection of products and experiments from the FREDTECH ecosystem. Some reposi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=8CA9C9&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages" />
+<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5&rank_icon=github" alt="Estatísticas do GitHub de Frederico" /></a>
+<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5" alt="Linguagens de programação mais utilizadas no GitHub" /></a>
 
 <br/>
 
