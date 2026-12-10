@@ -76,8 +76,8 @@ A selection of products and experiments from the FREDTECH ecosystem. Some reposi
 
 <div align="center">
 
-<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5&rank_icon=github" alt="Estatísticas do GitHub de Frederico" /></a>
-<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5" alt="Linguagens de programação mais utilizadas no GitHub" /></a>
+<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-stats-extended.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5&rank_icon=github" alt="Estatísticas do GitHub de Frederico" /></a>
+<a href="https://github.com/FREDTECHSYSTEMS"><img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00DDF5" alt="Linguagens de programação mais utilizadas no GitHub" /></a>
 
 <br/>
 
