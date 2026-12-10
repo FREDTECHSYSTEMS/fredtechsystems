@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="682" viewBox="0 0 2048 682" role="img" aria-labelledby="title desc">
 <title id="title">FREDTECH SOLUTIONS</title>
-<desc id="desc">FREDTECH SOLUTIONS logo with a cyan geometric hexagonal mark and white and cyan lettering.</desc>
+<desc id="desc">FREDTECH SOLUTIONS official brand mark, with a turquoise dimensional hexagonal symbol, silver FRED lettering, turquoise TECH lettering and spaced silver SOLUTIONS subtitle.</desc>
 <defs>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#00E5FF"/>
-    <stop offset="1" stop-color="#0077D9"/>
-  </linearGradient>
+ <linearGradient id="turquoise" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00F6EE"/><stop offset=".48" stop-color="#00BFD0"/><stop offset="1" stop-color="#006B91"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".58" stop-color="#E6EAF0"/><stop offset="1" stop-color="#AAB4C0"/></linearGradient>
+ <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00334D"/><stop offset="1" stop-color="#001B30"/></linearGradient>
 </defs>
-<rect width="760" height="180" rx="18" fill="#080D16"/>
-<g transform="translate(34 28)">
-  <path d="M54 0 101 27 101 81 54 108 7 81 7 27Z" fill="none" stroke="url(#cyan)" stroke-width="13" stroke-linejoin="round"/>
-  <path d="M30 40 54 27 78 40 54 54Z" fill="#EAF8FF"/>
-  <path d="M30 40 54 54 54 82 30 68Z" fill="#A9DDF5"/>
-  <path d="M78 40 54 54 54 82 78 68Z" fill="#FFFFFF"/>
+<!-- Hexagonal F symbol -->
+<path d="M291 95 453 188 Q503 216 503 263 L503 350 Q503 378 476 394 L422 425 422 348 293 274 163 349 163 479 293 554 422 479 422 558 293 633 89 515 Q65 501 65 470 L65 242 Q65 210 94 194Z" fill="url(#turquoise)" stroke="#00E8EE" stroke-width="5"/>
+<path d="M132 301 293 212 422 286 422 349 293 423 163 349Z" fill="url(#shadow)"/>
+<path d="M163 349 293 274 422 349 293 423Z" fill="url(#silver)" stroke="#CBD4DE" stroke-width="3"/>
+<path d="M163 349 293 423 422 349 422 425 293 500 163 425Z" fill="#002D49"/>
+<!-- Wordmark -->
+<g font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" letter-spacing="-8">
+ <text x="558" y="376" font-size="242" fill="url(#silver)" stroke="#9AA6B2" stroke-width="2" paint-order="stroke">FRED</text>
+ <text x="1295" y="376" font-size="242" fill="url(#turquoise)" stroke="#007D98" stroke-width="2" paint-order="stroke">TECH</text>
 </g>
-<text x="164" y="91" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#FFFFFF">FRED<tspan fill="#00DDF5">TECH</tspan></text>
-<text x="169" y="132" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="12" fill="#DCEAF4">SOLUTIONS</text>
+<path d="M562 448 H776 M1785 448 H1992" stroke="url(#turquoise)" stroke-width="10" stroke-linecap="round"/>
+<text x="820" y="486" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="600" letter-spacing="42" fill="url(#silver)">SOLUTIONS</text>
 </svg>
