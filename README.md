@@ -1,140 +1,85 @@
-<img width="2172" height="724" alt="Logo futurista FREDTECH em ciano" src="https://github.com/user-attachments/assets/c59bf60c-8bcf-4105-8ecc-00f28e3529fa" />
-<!-- ======================================================= -->
-<!-- FREDTECHSYSTEMS | README do perfil GitHub                -->
-<!-- ======================================================= -->
+<!-- FREDERICO GOULART ABREU | GitHub Profile README -->
 
 <div align="center">
 
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0B0B0C,100:252525&text=FREDTECHSYSTEMS&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Desenvolvimento%20de%20Software%20%7C%20Produtos%20Digitais%20%7C%20Tecnologia&descAlignY=68&descSize=14" width="100%" alt="FREDTECHSYSTEMS — Desenvolvimento de Software" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:080C14,50:101B2B,100:173653&text=FREDERICO%20GOULART%20ABREU&fontColor=FFFFFF&fontSize=38&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20DIGITAL%20PRODUCT%20CREATOR&descAlignY=65&descSize=13" alt="Frederico Goulart Abreu" />
 
 # Frederico Goulart Abreu
 
-**Desenvolvedor de Software · Fundador da FREDTECHSYSTEMS**
+### Software Developer · Digital Product Creator
 
-[![Site](https://img.shields.io/badge/Site-FREDTECHSYSTEMS-111111?style=flat-square&logo=vercel&logoColor=white)](https://site-fredtechsystems.vercel.app/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-Explorar-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://fredericogoulart.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-FREDTECHSYSTEMS-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/FREDTECHSYSTEMS)
+Building digital experiences, applications and technology products.
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-101B2B?style=for-the-badge&logo=vercel&logoColor=white)](https://fredericogoulart.vercel.app/)
+[![FREDTECH SOLUTIONS](https://img.shields.io/badge/FREDTECH%20SOLUTIONS-Company-101B2B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://site-fredtechsystems.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-FREDTECHSYSTEMS-101B2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FREDTECHSYSTEMS)
 
 </div>
 
 ---
 
-## Perfil profissional
+## About me
 
-Sou **Frederico Goulart Abreu**, estudante de Desenvolvimento de Sistemas e criador independente de soluções digitais sob a marca **FREDTECHSYSTEMS**.
+I'm **Frederico Goulart Abreu**, an independent developer and creator of digital products behind the **FREDTECH** ecosystem.
 
-Meu trabalho reúne desenvolvimento de aplicações, design de interfaces, automação e resolução de problemas. Gosto de transformar ideias em produtos funcionais, explorando arquitetura, experiência do usuário e as tecnologias necessárias para cada solução.
+I enjoy turning ideas into useful digital experiences — from web applications and productivity tools to education platforms, business systems and interactive projects.
 
-- **Foco atual:** desenvolvimento web e engenharia de software.
-- **Em aprendizado:** análise de sistemas, lógica de programação, bancos de dados e arquitetura de aplicações.
-- **Abordagem:** funcionalidades úteis, interfaces intuitivas e evolução contínua.
-- **Marca:** FREDTECHSYSTEMS — produtos digitais e projetos de tecnologia.
+My work combines software development, interface design, problem-solving and continuous learning.
 
-## Produtos e projetos em destaque
+- **Focus:** Web development and digital products.
+- **Interests:** Software architecture, UI/UX, automation and artificial intelligence.
+- **Approach:** Build, test, improve and keep learning.
+- **Company:** FREDTECH SOLUTIONS.
+- **Developer identity:** FREDTECHSYSTEMS.
 
-Uma seleção de produtos e aplicações que idealizei ou desenvolvi. Alguns projetos estão em repositórios privados; seus códigos-fonte não estão disponíveis publicamente.
+## Selected projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>FREDTECH OMNIA</h3>
-      Conceito de sistema integrado de gestão empresarial (ERP), com módulos de estoque, compras, recursos humanos e financeiro, além de uma interface de assistente virtual.
-      <br/><br/>
-      <strong>Tecnologias:</strong> React · TypeScript · Vite
-      <br/>
-      <sub>Código-fonte em repositório privado</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ORACULUM AI</h3>
-      Assistente de inteligência artificial local, desenvolvido para trabalhar com modelos Ollama. Inclui chat com respostas em tempo real, histórico de conversas, pesquisa e configurações de modelos.
-      <br/><br/>
-      <strong>Tecnologias:</strong> JavaScript · Node.js · Ollama
-      <br/>
-      <sub>Código-fonte em repositório privado</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CONVERSIO</h3>
-      Plataforma de produtividade para documentos, com ferramentas para PDF, conversão de imagens, arquivos recentes, painel de controle e experiência de autenticação.
-      <br/><br/>
-      <strong>Tecnologias:</strong> HTML · CSS · JavaScript · Firebase
-      <br/>
-      <sub>Código-fonte em repositório privado</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>VITALIS · Saúde e Cuidados Médicos</h3>
-      Conceito de plataforma digital para a área da saúde, com agendamento de consultas, prontuários eletrônicos e áreas específicas para administradores, profissionais e pacientes.
-      <br/><br/>
-      <strong>Tecnologias:</strong> React · Vite · CSS
-      <br/>
-      <sub>Código-fonte em repositório privado</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>LUMINIS SGE / NEXUS ESCOLAR</h3>
-      Soluções de gestão educacional voltadas à organização da rotina acadêmica, dados de alunos, turmas, notas, matrículas e relatórios.
-      <br/><br/>
-      <strong>Área:</strong> Gestão educacional · Aplicações web
-    </td>
-    <td width="50%" valign="top">
-      <h3>HUBTRACK CRM</h3>
-      Projeto de gestão de relacionamento com clientes, desenvolvido para organizar informações de clientes e processos comerciais.
-      <br/><br/>
-      <strong>Área:</strong> CRM · Gestão de clientes
-      <br/>
-      <a href="https://github.com/FREDTECHSYSTEMS/hubtrack">Repositório público</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>FREDTECH PDFSUITE</h3>
-      Suíte de produtividade para PDF, executada no navegador, com ferramentas para documentos e uma experiência de uso dedicada.
-      <br/><br/>
-      <strong>Área:</strong> Produtividade · Documentos
-      <br/>
-      <a href="https://fredtech-pdf-suite.vercel.app/">Acessar produto</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>INVENTA CONTROLE</h3>
-      Conceito de sistema para gestão de estoque, acompanhamento de produtos, movimentações e processos de reposição.
-      <br/><br/>
-      <strong>Área:</strong> Controle de estoque · ERP
-      <br/>
-      <a href="https://inventa-controle-de-estoque-erp.vercel.app/">Acessar produto</a>
-    </td>
-  </tr>
-</table>
+A selection of products and experiments from the FREDTECH ecosystem. Some repositories are private; those projects are presented as descriptions rather than public source-code links.
 
-### Projetos acadêmicos e experimentais
+| Project | What it explores |
+|---|---|
+| **FREDTECH OMNIA** | Integrated business-management platform concept. |
+| **ORACULUM AI** | AI assistant experimentation and local model workflows. |
+| **FREDTECH CONVERSIO** | Document and PDF productivity tools. |
+| **FREDTECH SCHOLARIUM** | Digital learning and education solutions. |
+| **NEXUS ESCOLAR** | Academic and school-management workflows. |
+| **FREDTECH MEDICAL** | Digital solutions concept for healthcare workflows. |
+| **HUBTRACK** | Customer relationship and business-management project. |
+| **FREDTECH PDFSUITE** | Browser-based PDF productivity. |
+| **INVENTA CONTROLE** | Inventory and stock-management workflows. |
+| **BROSSVERSE / BROS** | Game development and interactive experiences. |
+| **MOVIMENTE-SE** | Interactive project focused on movement. |
+| **MEU CORTE** | Service and barbershop management concept. |
 
-- **Pizzaria MVC** — aplicação em Python organizada no padrão Model–View–Controller (MVC), com gerenciamento de clientes, produtos, mesas, pedidos, estoque e pagamentos. [Repositório](https://github.com/FREDTECHSYSTEMS/pizzaria-mvc)
-- **Footsim** — projeto de simulação de futebol. [Repositório](https://github.com/FREDTECHSYSTEMS/Footsim)
-- **RPG** — projeto experimental de desenvolvimento de jogos. [Repositório](https://github.com/FREDTECHSYSTEMS/rpg)
+### Public repositories
 
-## Tecnologias
+- [Hubtrack](https://github.com/FREDTECHSYSTEMS/hubtrack)
+- [Nexus-2](https://github.com/FREDTECHSYSTEMS/Nexus-2)
+- [Gibiteca](https://github.com/FREDTECHSYSTEMS/gibiteca)
+- [Pizzaria MVC](https://github.com/FREDTECHSYSTEMS/pizzaria-mvc)
+- [Footsim](https://github.com/FREDTECHSYSTEMS/Footsim)
+- [RPG](https://github.com/FREDTECHSYSTEMS/rpg)
+
+## Technologies & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,react,ts,vite,nodejs,mysql,sqlite,firebase,git,github,vscode&perline=7" alt="Tecnologias utilizadas" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,react,ts,vite,nodejs,mysql,sqlite,firebase,git,github,vscode&perline=7" alt="Technology icons" />
 
 </div>
 
-**Áreas de interesse:** Desenvolvimento Front-end · Arquitetura de software · Modelagem de bancos de dados · UI/UX · Automação · Aplicações com inteligência artificial.
+*Technologies shown reflect tools used or explored across my projects and learning journey.*
 
-## Visão geral do GitHub
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&include_all_commits=true" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=8CA9C9&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=FREDTECHSYSTEMS&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=FREDTECHSYSTEMS&hide_border=true&background=0D1117&ring=8CA9C9&fire=8CA9C9&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
 
 </div>
 
@@ -142,12 +87,12 @@ Uma seleção de produtos e aplicações que idealizei ou desenvolvi. Alguns pro
 
 <div align="center">
 
-**FREDTECHSYSTEMS**
+**FREDTECH SOLUTIONS**
 
-*Desenvolvendo tecnologia útil. Aprendendo continuamente. Criando com propósito.*
+*Technology with purpose. Ideas transformed into digital experiences.*
 
-[Site oficial](https://site-fredtechsystems.vercel.app/) · [Portfólio](https://fredericogoulart.vercel.app/) · [GitHub](https://github.com/FREDTECHSYSTEMS)
+[Portfolio](https://fredericogoulart.vercel.app/) · [Company website](https://site-fredtechsystems.vercel.app/) · [GitHub](https://github.com/FREDTECHSYSTEMS)
 
-<sub>© Frederico Goulart Abreu · FREDTECHSYSTEMS</sub>
+<sub>© Frederico Goulart Abreu</sub>
 
 </div>
