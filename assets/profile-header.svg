@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-labelledby="t d">
+<title id="t">Frederico Goulart — FREDTECHSYSTEMS</title><desc id="d">Dark navy technology header with electric blue circuit lines, FG monogram, developer identity and FREDTECHSYSTEMS branding.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020814"/><stop offset=".55" stop-color="#06172d"/><stop offset="1" stop-color="#020713"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#007bff"/><stop offset=".5" stop-color="#19c5ff"/><stop offset="1" stop-color="#0068ff"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9bfd5"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="300" fill="url(#bg)"/>
+<g fill="none" stroke="#087cff" stroke-width="2" opacity=".55">
+ <path d="M0 35H130L165 70H250L290 30H430L470 0M0 240H160L205 195H300L350 245H500"/>
+ <path d="M1600 25H1480L1440 65H1340L1300 20H1180L1140 0M1600 245H1460L1420 205H1320L1280 250H1160"/>
+ <path d="M620 0L660 40H850L885 75H1010L1050 35H1180"/>
+</g>
+<g opacity=".25" fill="#087cff">
+ <rect x="1370" y="0" width="230" height="300"/>
+ <path d="M1390 20h190v12h-190zm0 34h190v12h-190zm0 34h190v12h-190zm0 34h190v12h-190zm0 34h190v12h-190zm0 34h190v12h-190z"/>
+</g>
+<g filter="url(#glow)">
+ <circle cx="155" cy="150" r="112" fill="#020b18" stroke="url(#blue)" stroke-width="6"/>
+ <circle cx="155" cy="150" r="98" fill="none" stroke="#164a86" stroke-width="2"/>
+ <text x="67" y="187" font-family="Arial Black,Arial,sans-serif" font-size="105" font-weight="900" font-style="italic" fill="url(#silver)">F</text>
+ <text x="145" y="187" font-family="Arial Black,Arial,sans-serif" font-size="105" font-weight="900" font-style="italic" fill="url(#blue)">G</text>
+</g>
+<text x="310" y="123" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" fill="#f4f8ff">Frederico <tspan fill="#159cff">Goulart</tspan></text>
+<text x="312" y="170" font-family="Arial,Helvetica,sans-serif" font-size="31" fill="#d7e8f8">Developer  |  Technology Enthusiast</text>
+<path d="M312 195H790" stroke="url(#blue)" stroke-width="2"/>
+<text x="312" y="235" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#b7d8f5">Founder of</text>
+<text x="455" y="235" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="1" fill="#19baff">FREDTECHSYSTEMS™</text>
+<path d="M890 65V238" stroke="#00aaff" stroke-width="2" opacity=".8"/>
+<text x="960" y="142" font-family="Arial Black,Arial,sans-serif" font-size="48" font-style="italic" font-weight="900" fill="url(#silver)">FREDTECH<tspan fill="#138fff">SYSTEMS</tspan></text>
+<text x="1000" y="180" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="3" fill="#c9e5ff">TECHNOLOGY • INNOVATION • DEVELOPMENT</text>
+<path d="M0 286H1600" stroke="url(#blue)" stroke-width="4" filter="url(#glow)"/>
+</svg>
