@@ -1,115 +1,69 @@
-<!-- PROFILE README | Frederico Goulart Abreu -->
+<!-- Frederico Goulart Abreu | GitHub Profile README -->
+
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="100%" alt="Frederico Goulart — FREDTECHSYSTEMS technology header" />
+# Hi 👋, I'm <a href="https://fredericogoulart.vercel.app/">Frederico Goulart</a>
+
+### Developer in Progress · Technology Enthusiast · Digital Product Creator
+
+Building digital experiences, web applications and products through the **FREDTECH** ecosystem.
+
+<img src="https://komarev.com/ghpvc/?username=FREDTECHSYSTEMS&label=Profile%20views&color=168BFF&style=flat" alt="Profile views" />
 
 </div>
 
-<table>
-<tr>
-<td width="31%" valign="top">
-
-## 👤 Sobre mim
-
-Olá! Sou Frederico, desenvolvedor em formação, apaixonado por tecnologia, inovação e soluções digitais. Desenvolvo projetos que buscam unir produtividade, desempenho e experiência do usuário.
-
-**📍 Localização:** Brasil
-
-**🌐 Portfólio:**  
-<a href="https://fredericogoulart.vercel.app/">fredericogoulart.vercel.app</a>
-
-**💻 GitHub:**  
-<a href="https://github.com/FREDTECHSYSTEMS">github.com/FREDTECHSYSTEMS</a>
-
-**🏢 Empresa:**  
-<a href="https://site-fredtechsystems.vercel.app/">FREDTECH SOLUTIONS</a>
-
 ---
 
-## 📊 Em números
+- 🔭 **Building:** digital products and web applications at FREDTECH SOLUTIONS.
+- 🌱 **Exploring:** software development, UI/UX, automation and new technologies.
+- 💡 **Interested in:** practical solutions, product design and technology innovation.
+- 🚀 **Featured work:** [FREDTECH CONVERSIO](https://conversiopdf.vercel.app/) · [FREDTECH SOLUTIONS](https://site-fredtechsystems.vercel.app/)
+- 🌐 **Portfolio:** [fredericogoulart.vercel.app](https://fredericogoulart.vercel.app/)
 
-<table>
-<tr>
-<td align="center"><h2>5+</h2><sub>Projetos</sub></td>
-<td align="center"><h2>∞</h2><sub>Aprendizado</sub></td>
-</tr>
-</table>
+## Contribution activity
 
-<blockquote>
-<i>“Grandes conquistas começam com o primeiro código.”</i><br/>
-<strong>— Frederico Goulart</strong>
-</blockquote>
+<div align="center">
 
-</td>
-<td width="69%" valign="top">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FREDTECHSYSTEMS&bg_color=0d1117&color=58a6ff&line=2f81f7&point=00c8ff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
-## 🚀 Projetos em destaque
+</div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://conversiopdf.vercel.app/">
-<img src="https://image.thum.io/get/width/600/crop/360/noanimate/https://conversiopdf.vercel.app/" width="100%" alt="Preview do FREDTECH CONVERSIO"/>
-</a>
-<h3 align="center"><a href="https://conversiopdf.vercel.app/">Conversio</a></h3>
-<p align="center">Plataforma de conversão e gerenciamento de arquivos PDF.</p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/FREDTECHSYSTEMS/FREDTECHSCHOLARIUM">
-<img src="https://placehold.co/600x360/06172D/19B8FF?font=montserrat&text=FREDTECH+SCHOLARIUM" width="100%" alt="FREDTECH SCHOLARIUM"/>
-</a>
-<h3 align="center">Scholarium</h3>
-<p align="center">Tecnologia para gestão educacional.</p>
-</td>
-<td width="33%" valign="top">
-<a href="https://site-fredtechsystems.vercel.app/">
-<img src="https://image.thum.io/get/width/600/crop/360/noanimate/https://site-fredtechsystems.vercel.app/" width="100%" alt="Preview FREDTECH SOLUTIONS"/>
-</a>
-<h3 align="center"><a href="https://site-fredtechsystems.vercel.app/">FREDTECHSYSTEMS™</a></h3>
-<p align="center">Ecossistema de projetos e soluções tecnológicas.</p>
-</td>
-</tr>
-</table>
-
-## 🛠️ Tecnologias
+## Connect with me
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,firebase,react,ts,vite,nodejs,mysql&perline=6" alt="Tecnologias"/>
+<a href="https://fredericogoulart.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://site-fredtechsystems.vercel.app/"><img src="https://img.shields.io/badge/FREDTECH_SOLUTIONS-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FREDTECH SOLUTIONS"/></a>
+<a href="https://github.com/FREDTECHSYSTEMS"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://conversiopdf.vercel.app/"><img src="https://img.shields.io/badge/Conversio-0D1117?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Conversio"/></a>
 </p>
 
-## 🎯 Objetivos
+## Languages and Tools
 
-- ☑ Desenvolvimento de sistemas
-- ☑ Soluções web e desktop
-- ☑ Automação de processos
-- ☑ Exploração de novas tecnologias
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,react,ts,vite,nodejs,mysql,sqlite,firebase,git,github,vscode&perline=8" alt="Languages and development tools" />
+</p>
+
+## GitHub Stats
 
 <div align="center">
 
-<h3><a href="https://site-fredtechsystems.vercel.app/">FREDTECHSYSTEMS™</a></h3>
-<i>Construindo um futuro mais tecnológico.</i>
+<a href="https://github.com/FREDTECHSYSTEMS">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="Frederico's GitHub statistics"/>
+</a>
+<a href="https://github.com/FREDTECHSYSTEMS">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages"/>
+</a>
 
 </div>
-
-</td>
-</tr>
-</table>
 
 ---
 
-## 📈 Atividade no GitHub
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=FREDTECHSYSTEMS&show_icons=true&hide_border=true&bg_color=061321&title_color=20AFFF&text_color=DBEAFE&icon_color=20AFFF" height="165" alt="Estatísticas do GitHub"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FREDTECHSYSTEMS&layout=compact&hide_border=true&bg_color=061321&title_color=20AFFF&text_color=DBEAFE" height="165" alt="Linguagens mais utilizadas"/>
-</div>
-
 <div align="center">
 
-<a href="https://fredericogoulart.vercel.app/">PORTFÓLIO</a> &nbsp;·&nbsp;
-<a href="https://site-fredtechsystems.vercel.app/">FREDTECH SOLUTIONS</a> &nbsp;·&nbsp;
-<a href="https://github.com/FREDTECHSYSTEMS?tab=repositories">REPOSITÓRIOS</a>
+**FREDTECHSYSTEMS™**
 
-<sub>© Frederico Goulart Abreu · FREDTECHSYSTEMS™</sub>
+*Technology · Innovation · Development*
+
+<sub>Building a more technological future, one project at a time.</sub>
 
 </div>
